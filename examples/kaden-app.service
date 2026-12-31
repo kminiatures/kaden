@@ -1,0 +1,13 @@
+[Unit]
+Description=家電の画面（kaden）
+
+[Service]
+# kaden を置いた場所に合わせて、2 か所を直す（%h はホームディレクトリ）
+WorkingDirectory=%h/kaden
+Environment=PYTHONPATH=%h/kaden
+ExecStart=/usr/bin/python3 -P -u -m kaden.web
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

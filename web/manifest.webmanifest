@@ -1,0 +1,2 @@
+{ "name": "家電", "short_name": "家電", "lang": "ja", "start_url": "/", "scope": "/", "display": "standalone", "background_color": "#f3f1ec", "theme_color": "#f3f1ec",
+  "icons": [{ "src": "/icon-180.png", "sizes": "180x180", "type": "image/png" }, { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }] }

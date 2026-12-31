@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# 家電の画面のサーバーと、kaden.local の名前。PC の起動時に自動で上がる（~/.config/systemd/user/kaden-*.service）
+u='kaden-app kaden-name'
+case "${1:-}" in
+  start|stop|restart) exec systemctl --user "$1" $u ;;
+  status) exec systemctl --user --no-pager status $u ;;
+  log) exec journalctl --user -u kaden-app --no-pager -n 50 ;;
+  *) echo '使い方: kaden-app start|stop|restart|status|log'; exit 2 ;;
+esac

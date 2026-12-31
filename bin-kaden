@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# -P: 今いる場所の Python のファイルを読まない
+here=$(dirname "$(readlink -f "$0")")
+PYTHONPATH="$here" exec python3 -P -m kaden "$@"

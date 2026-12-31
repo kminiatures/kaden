@@ -1,0 +1,163 @@
+{
+  "listen": [
+    "127.0.0.1"
+  ],
+  "port": 8753,
+  "hosts": [
+    "kaden.local"
+  ],
+  "clients": [
+    "127.0.0.1/32"
+  ],
+  "winter_months": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+  ],
+  "repeat_gap_seconds": 0.3,
+  "panels": [
+    {
+      "label": "エアコン",
+      "device": "aircon",
+      "columns": 2,
+      "buttons": [
+        {
+          "id": "hot",
+          "label": "暑い",
+          "look": "hot",
+          "device": "aircon",
+          "winter": {
+            "step": -1
+          },
+          "summer": {
+            "start": {
+              "mode": "cool",
+              "temp": 27
+            },
+            "again": -1
+          }
+        },
+        {
+          "id": "cold",
+          "label": "寒い",
+          "look": "cold",
+          "device": "aircon",
+          "winter": {
+            "start": {
+              "mode": "heat",
+              "temp": 25
+            },
+            "again": 1
+          },
+          "summer": {
+            "step": 1
+          }
+        },
+        {
+          "id": "stop",
+          "label": "エアコンを止める",
+          "look": "small",
+          "note": "",
+          "device": "aircon",
+          "words": [
+            "停止"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "テレビ",
+      "device": "tv",
+      "columns": 2,
+      "buttons": [
+        {
+          "id": "tv_on",
+          "label": "つける",
+          "note": "電源 入",
+          "device": "tv",
+          "words": [
+            "power_on"
+          ],
+          "repeat": 1,
+          "icon": "tv-on"
+        },
+        {
+          "id": "tv_off",
+          "label": "消す",
+          "note": "電源 切",
+          "device": "tv",
+          "words": [
+            "power_off"
+          ],
+          "repeat": 1,
+          "icon": "tv-off"
+        },
+        {
+          "id": "loud",
+          "label": "うるさい",
+          "note": "音量 −3",
+          "device": "tv",
+          "words": [
+            "volume_down"
+          ],
+          "repeat": 3,
+          "icon": "minus"
+        },
+        {
+          "id": "quiet",
+          "label": "聞こえない",
+          "note": "音量 ＋3",
+          "device": "tv",
+          "words": [
+            "volume_up"
+          ],
+          "repeat": 3,
+          "icon": "plus"
+        }
+      ]
+    },
+    {
+      "label": "入力切替",
+      "device": "tv",
+      "columns": 3,
+      "buttons": [
+        {
+          "id": "ps5",
+          "label": "PS5",
+          "note": "HDMI1",
+          "device": "tv",
+          "words": [
+            "hdmi1"
+          ],
+          "repeat": 1,
+          "icon": "gamepad"
+        },
+        {
+          "id": "switch",
+          "label": "Switch",
+          "note": "HDMI4",
+          "device": "tv",
+          "words": [
+            "hdmi4"
+          ],
+          "repeat": 1,
+          "icon": "handheld"
+        },
+        {
+          "id": "a8",
+          "label": "A8",
+          "note": "HDMI3",
+          "device": "tv",
+          "words": [
+            "hdmi3"
+          ],
+          "repeat": 1,
+          "icon": "minipc"
+        }
+      ]
+    }
+  ]
+}

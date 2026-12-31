@@ -1,0 +1,11 @@
+[Unit]
+Description=家の中に kaden.local の名前を知らせる（IPv4 だけ）
+
+[Service]
+# この PC の住所に直す
+ExecStart=/usr/bin/avahi-publish -a -R kaden.local 192.168.1.10
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

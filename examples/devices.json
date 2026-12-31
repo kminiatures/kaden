@@ -1,0 +1,227 @@
+{
+  "remos": {
+    "living": {
+      "name": "Remo-ABCDEF",
+      "ip": "192.168.1.20"
+    }
+  },
+  "devices": {
+    "aircon": {
+      "label": "エアコン",
+      "aliases": [
+        "ac"
+      ],
+      "remo": "living",
+      "type": "mitsubishi_ac",
+      "verified": []
+    },
+    "tv": {
+      "label": "テレビ",
+      "aliases": [
+        "television"
+      ],
+      "remo": "living",
+      "type": "buttons",
+      "buttons": {
+        "volume_up": {
+          "label": "音量上げる",
+          "aliases": [
+            "音量アップ",
+            "vol+"
+          ],
+          "verified": false,
+          "nec": {
+            "address": "04",
+            "command": "02"
+          }
+        },
+        "volume_down": {
+          "label": "音量下げる",
+          "aliases": [
+            "音量ダウン",
+            "vol-"
+          ],
+          "nec": {
+            "address": "04",
+            "command": "03"
+          },
+          "verified": false
+        },
+        "mute": {
+          "label": "消音",
+          "aliases": [
+            "ミュート"
+          ],
+          "nec": {
+            "address": "04",
+            "command": "09"
+          },
+          "verified": false
+        },
+        "power": {
+          "label": "電源",
+          "aliases": [],
+          "nec": {
+            "address": "04",
+            "command": "08"
+          },
+          "verified": false
+        },
+        "channel_up": {
+          "label": "チャンネル上げる",
+          "aliases": [
+            "ch+"
+          ],
+          "nec": {
+            "address": "04",
+            "command": "00"
+          },
+          "verified": false
+        },
+        "channel_down": {
+          "label": "チャンネル下げる",
+          "aliases": [
+            "ch-"
+          ],
+          "nec": {
+            "address": "04",
+            "command": "01"
+          },
+          "verified": false
+        },
+        "input": {
+          "label": "入力切替",
+          "aliases": [
+            "入力",
+            "source"
+          ],
+          "nec": {
+            "address": "04",
+            "command": "0B"
+          },
+          "verified": false
+        },
+        "home": {
+          "label": "ホーム",
+          "aliases": [],
+          "nec": {
+            "address": "04",
+            "command": "7C"
+          },
+          "verified": false
+        },
+        "back": {
+          "label": "戻る",
+          "aliases": [],
+          "nec": {
+            "address": "04",
+            "command": "28"
+          },
+          "verified": false
+        },
+        "enter": {
+          "label": "決定",
+          "aliases": [
+            "ok"
+          ],
+          "nec": {
+            "address": "04",
+            "command": "44"
+          },
+          "verified": false
+        },
+        "up": {
+          "label": "上",
+          "aliases": [],
+          "nec": {
+            "address": "04",
+            "command": "40"
+          },
+          "verified": false
+        },
+        "down": {
+          "label": "下",
+          "aliases": [],
+          "nec": {
+            "address": "04",
+            "command": "41"
+          },
+          "verified": false
+        },
+        "left": {
+          "label": "左",
+          "aliases": [],
+          "nec": {
+            "address": "04",
+            "command": "07"
+          },
+          "verified": false
+        },
+        "right": {
+          "label": "右",
+          "aliases": [],
+          "nec": {
+            "address": "04",
+            "command": "06"
+          },
+          "verified": false
+        },
+        "power_on": {
+          "label": "電源入",
+          "aliases": [
+            "つける"
+          ],
+          "nec": {
+            "address": "04",
+            "command": "C4"
+          },
+          "verified": false
+        },
+        "power_off": {
+          "label": "電源切",
+          "aliases": [
+            "消す"
+          ],
+          "nec": {
+            "address": "04",
+            "command": "C5"
+          },
+          "verified": false
+        },
+        "hdmi1": {
+          "label": "HDMI1",
+          "aliases": [
+            "ps5"
+          ],
+          "nec": {
+            "address": "04",
+            "command": "CE"
+          },
+          "verified": false
+        },
+        "hdmi3": {
+          "label": "HDMI3",
+          "aliases": [
+            "a8"
+          ],
+          "nec": {
+            "address": "04",
+            "command": "E9"
+          },
+          "verified": false
+        },
+        "hdmi4": {
+          "label": "HDMI4",
+          "aliases": [
+            "switch"
+          ],
+          "nec": {
+            "address": "04",
+            "command": "DA"
+          },
+          "verified": false
+        }
+      }
+    }
+  }
+}
